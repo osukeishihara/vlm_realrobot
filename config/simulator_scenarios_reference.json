@@ -1,0 +1,25 @@
+[
+  {
+    "scenario_id": 1,
+    "figure": "a",
+    "start_edge_id": 1,
+    "target_node_id": 5,
+    "path": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "edge_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "toward_node_id": 2,
+    "scenario_text": "突き当りまで直進．停止．",
+    "route_source": "Explicit requested path shape from attached (a)-(g); resolves equal-hop route ties; same existing describe_route method",
+    "original_six_case_id": 1
+  }
+]

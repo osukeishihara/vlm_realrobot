@@ -1,0 +1,5 @@
+<launch><param name="/codex/private_marker" value="six_scenario_fresh_training_20261117" />
+<include file="$(find gazebo_ros)/launch/empty_world.launch"><arg name="world_name" value="/home/osuke/gamma_ws/src/vlm_evaluation/red_signed_cone_pilot_20261214/runs/S01E03_pilot/configs/facility_codex.world" /><arg name="gui" value="false" /><arg name="verbose" value="true" /></include>
+<param name="robot_description" command="/usr/bin/python3 /home/osuke/gamma_ws/src/vlm_evaluation/gazebo/robot_description.py /home/osuke/gamma_ws/src/orne_navigation/orne_description/urdf/gamma/orne_gamma.urdf.xacro false" />
+<node pkg="robot_state_publisher" type="robot_state_publisher" name="robot_state_publisher_codex" />
+</launch>

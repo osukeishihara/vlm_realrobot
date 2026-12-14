@@ -1,0 +1,18 @@
+[
+  {
+    "filename": "Qwen3.5-2B-Q4_K_M.gguf",
+    "simulator_path": "/home/osuke/vlm_qwen35_gguf_test/models/Qwen3.5-2B-Q4_K_M.gguf",
+    "bytes": 1280835840,
+    "sha256": "aaf42c8b7c3cab2bf3d69c355048d4a0ee9973d48f16c731c0520ee914699223",
+    "revision": "e6aca44e05dfc70346d1754913633f92232f49a4",
+    "url": "https://huggingface.co/Repasar-Labs/qwen3.5-2b-gguf/resolve/e6aca44e05dfc70346d1754913633f92232f49a4/Qwen3.5-2B-Q4_K_M.gguf"
+  },
+  {
+    "filename": "mmproj-F16.gguf",
+    "simulator_path": "/home/osuke/vlm_qwen35_gguf_test/models/mmproj-F16.gguf",
+    "bytes": 668227264,
+    "sha256": "7035e9cb8d7c6a9681d07eef9a364783e86ea4cd73faab2eabb4f43a101830c7",
+    "revision": "e6aca44e05dfc70346d1754913633f92232f49a4",
+    "url": "https://huggingface.co/Repasar-Labs/qwen3.5-2b-gguf/resolve/e6aca44e05dfc70346d1754913633f92232f49a4/mmproj-F16.gguf"
+  }
+]

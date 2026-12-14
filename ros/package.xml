@@ -1,0 +1,12 @@
+<package format="2">
+  <name>vlm_real_robot_t3</name>
+  <version>0.1.0</version>
+  <description>Timestamped T3 obstacle-check client</description>
+  <maintainer email="maintainer@example.invalid">Local operator</maintainer>
+  <license>See original project for source terms</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <exec_depend>rospy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+</package>

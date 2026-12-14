@@ -1,0 +1,10 @@
+<launch>
+  <arg name="camera_topic" default="/camera_center/image_raw"/>
+  <arg name="url" default="http://127.0.0.1:18485"/>
+  <arg name="config" default="$(find vlm_real_robot_t3)/../config/simulator_runtime.json"/>
+  <node pkg="vlm_real_robot_t3" type="t3_obstacle_node.py" name="t3_obstacle_check" output="screen">
+    <param name="camera_topic" value="$(arg camera_topic)"/>
+    <param name="url" value="$(arg url)"/>
+    <param name="config" value="$(arg config)"/>
+  </node>
+</launch>
